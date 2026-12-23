@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-23 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-23 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-23 |
 | [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-12-23 |
