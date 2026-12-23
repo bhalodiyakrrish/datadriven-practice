@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Deploy Count by Service](./practice/sql/deploy-count-by-service) | SQL | Easy | 2026-12-23 |
 | [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-23 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-23 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-23 |
