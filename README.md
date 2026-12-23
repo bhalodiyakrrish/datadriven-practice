@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-23 |
 | [All Infra Regions](./practice/sql/all-infra-regions) | SQL | Easy | 2026-12-23 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
 
