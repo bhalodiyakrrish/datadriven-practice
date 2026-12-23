@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-12-23 |
 | [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-23 |
 | [Annual Cloud Spend](./practice/sql/annual-cloud-spend) | SQL | Easy | 2026-12-23 |
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-23 |
