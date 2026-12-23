@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Budget-Friendly Products](./practice/sql/budget-friendly-products) | SQL | Easy | 2026-12-23 |
+| [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-12-23 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-23 |
 | [Rehearsal for Disaster](./practice/sql/rehearsal-for-disaster) | SQL | Easy | 2026-12-23 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-12-19 |
