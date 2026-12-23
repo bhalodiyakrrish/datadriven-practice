@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 |---|---|---|---|
 | [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-23 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-23 |
-| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-12-23 |
+| [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-23 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-12-23 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-12-23 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-23 |
