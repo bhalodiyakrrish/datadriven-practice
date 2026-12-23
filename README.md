@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Average Watch Time by Format](./practice/sql/average-watch-time-by-format) | SQL | Easy | 2026-12-23 |
 | [Alert Hotspots by Service and Severity](./practice/sql/alert-hotspots-by-service-and-severity) | SQL | Easy | 2026-12-23 |
 | [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-12-23 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-23 |
