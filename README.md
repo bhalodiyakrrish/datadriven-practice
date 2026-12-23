@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Clean Cache CDN Edges](./practice/sql/clean-cache-cdn-edges) | SQL | Easy | 2026-12-23 |
 | [Changing the Locks](./practice/sql/changing-the-locks) | SQL | Easy | 2026-12-23 |
 | [The Middle Shelf](./practice/sql/the-middle-shelf) | SQL | Easy | 2026-12-23 |
 | [Actually Available](./practice/sql/actually-available) | SQL | Easy | 2026-12-23 |
