@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Content Type Distribution](./practice/sql/content-type-distribution) | SQL | Easy | 2026-12-23 |
+| [The Balanced Calendar](./practice/sql/the-balanced-calendar) | SQL | Easy | 2026-12-23 |
 | [Back for More](./practice/sql/back-for-more) | SQL | Easy | 2026-12-23 |
 | [Still Watching](./practice/sql/still-watching) | SQL | Easy | 2026-12-23 |
 | [The Loudest Service](./practice/sql/the-loudest-service) | SQL | Easy | 2026-12-23 |
