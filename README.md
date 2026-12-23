@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Unused Read Tokens](./practice/sql/unused-read-tokens) | SQL | Easy | 2026-12-23 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-23 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-23 |
 | [Green Lights on the Order Line](./practice/sql/green-lights-on-the-order-line) | SQL | Easy | 2026-12-23 |
