@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Campaigns With Most Clicks](./practice/sql/campaigns-with-most-clicks) | SQL | Easy | 2026-12-23 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-23 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-23 |
 | [Feature Flag Adoption](./practice/sql/feature-flag-adoption) | SQL | Easy | 2026-12-23 |
