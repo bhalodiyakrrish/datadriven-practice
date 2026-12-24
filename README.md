@@ -14,7 +14,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-23 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-23 |
 | [Both On and Off](./practice/sql/both-on-and-off) | SQL | Easy | 2026-12-23 |
-| [Higher Performing Variant](./practice/sql/higher-performing-variant) | SQL | Easy | 2026-12-23 |
+| [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-23 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-12-23 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-12-23 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-23 |
