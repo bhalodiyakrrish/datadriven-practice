@@ -17,7 +17,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | [Split Decision](./practice/sql/split-decision) | SQL | Easy | 2026-12-23 |
 | [The Cloud Years](./practice/sql/the-cloud-years) | SQL | Easy | 2026-12-23 |
 | [Worlds Apart](./practice/sql/worlds-apart) | SQL | Easy | 2026-12-23 |
-| [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-23 |
+| [Anything But Average](./practice/sql/anything-but-average) | SQL | Easy | 2026-12-23 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-23 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-23 |
 | [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-23 |
