@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-23 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-23 |
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-23 |
-| [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-12-23 |
+| [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-23 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-12-23 |
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-23 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-12-23 |
