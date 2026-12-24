@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-23 |
 | [Silence at the Gate](./practice/sql/silence-at-the-gate) | SQL | Easy | 2026-12-23 |
 | [Going Long](./practice/sql/going-long) | SQL | Easy | 2026-12-23 |
-| [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-23 |
+| [Paying for Attention](./practice/sql/paying-for-attention) | SQL | Easy | 2026-12-23 |
 | [Keys Never Turned](./practice/sql/keys-never-turned) | SQL | Easy | 2026-12-23 |
 | [A Low Bar](./practice/sql/a-low-bar) | SQL | Easy | 2026-12-23 |
 | [Ghosts in the Scheduler](./practice/sql/ghosts-in-the-scheduler) | SQL | Easy | 2026-12-23 |
