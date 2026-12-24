@@ -19,7 +19,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | [Average Node Utilization](./practice/sql/average-node-utilization) | SQL | Easy | 2026-12-23 |
 | [Features With Missing Values](./practice/sql/features-with-missing-values) | SQL | Easy | 2026-12-23 |
 | [The Roads In](./practice/sql/the-roads-in) | SQL | Easy | 2026-12-23 |
-| [Unique Searchers](./practice/sql/unique-searchers) | SQL | Easy | 2026-12-23 |
+| [The Search Party](./practice/sql/the-search-party) | SQL | Easy | 2026-12-23 |
 | [Gateway Connection Timeouts](./practice/sql/gateway-connection-timeouts) | SQL | Easy | 2026-12-23 |
 | [Content Duration Snapshot](./practice/sql/content-duration-snapshot) | SQL | Easy | 2026-12-23 |
 | [Targeted Ad Campaigns](./practice/sql/targeted-ad-campaigns) | SQL | Easy | 2026-12-23 |
