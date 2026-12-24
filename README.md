@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-12-24 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-24 |
 | [Dead Weight](./practice/sql/dead-weight) | SQL | Easy | 2026-12-24 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-12-23 |
