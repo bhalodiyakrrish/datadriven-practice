@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Fleet at Large](./practice/sql/the-fleet-at-large) | SQL | Easy | 2026-12-24 |
 | [Where the Money Sits](./practice/sql/where-the-money-sits) | SQL | Easy | 2026-12-24 |
 | [House Calls](./practice/sql/house-calls) | SQL | Easy | 2026-12-24 |
 | [Where the Code Piles Up](./practice/sql/where-the-code-piles-up) | SQL | Easy | 2026-12-24 |
