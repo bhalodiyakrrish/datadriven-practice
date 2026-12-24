@@ -1,0 +1,7 @@
+SELECT
+  repo_name,
+  SUM(added) AS total_added,
+  DENSE_RANK() OVER(ORDER BY SUM(added) DESC) AS rank
+FROM repo_commits
+GROUP BY repo_name
+ORDER BY rank ASC, repo_name ASC;
