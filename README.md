@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-12-23 |
-| [Noisiest Tables by DQ Failures](./practice/sql/noisiest-tables-by-dq-failures) | SQL | Easy | 2026-12-23 |
+| [Damaged Goods](./practice/sql/damaged-goods) | SQL | Easy | 2026-12-23 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-12-23 |
 | [The Merit Circle](./practice/sql/the-merit-circle) | SQL | Easy | 2026-12-23 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-12-23 |
