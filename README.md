@@ -1,6 +1,6 @@
-# fair_delta_3740's data engineering practice
+# krrish_b_de's data engineering practice
 
-Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
 
 <!-- datadriven:index:start -->
 
@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fair_delta_3740), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Dead Weight](./practice/sql/dead-weight) | SQL | Easy | 2026-12-24 |
 | [The Loudest in the Room](./practice/sql/the-loudest-in-the-room) | SQL | Easy | 2026-12-23 |
 | [Damaged Goods](./practice/sql/damaged-goods) | SQL | Easy | 2026-12-23 |
 | [Fame and Fortune](./practice/sql/fame-and-fortune) | SQL | Easy | 2026-12-23 |
