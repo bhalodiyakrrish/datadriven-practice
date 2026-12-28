@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-12-28 |
 | [Refused Entry](./practice/python/refused-entry) | Python | Easy | 2026-12-26 |
 | [The Last Safe Place](./practice/python/the-last-safe-place) | Python | Easy | 2026-12-26 |
 | [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-12-24 |
