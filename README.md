@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2026-12-28 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-28 |
 | [Slim Pickings](./practice/sql/slim-pickings) | SQL | Medium | 2026-12-28 |
 | [Return on a Glance](./practice/sql/return-on-a-glance) | SQL | Medium | 2026-12-28 |
