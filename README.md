@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-12-28 |
 | [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-12-28 |
 | [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-28 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-12-28 |
