@@ -1,0 +1,17 @@
+# Everything Said Twice
+
+*Sorry came up more than love*
+
+[Python · Easy · on DataDriven](https://datadriven.io/problems/everything_said_twice)
+
+## How it went
+
+| | |
+|---|---|
+| Solved | 2026-12-28 |
+| Accepted | on the first submission |
+| Time | 4 min |
+| Hints | none |
+| Concepts | Collections, Dictionaries, Frequency Counting, String Methods, Splitting & Joining |
+
+The accepted solution is in [`solution.py`](./solution.py).
