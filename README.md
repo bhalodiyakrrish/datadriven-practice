@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where Quality Breaks](./practice/sql/where-quality-breaks) | SQL | Medium | 2026-12-28 |
 | [Signed In Elsewhere](./practice/sql/signed-in-elsewhere) | SQL | Medium | 2026-12-28 |
 | [Stay a While](./practice/sql/stay-a-while) | SQL | Medium | 2026-12-28 |
 | [The Longest Stay](./practice/sql/the-longest-stay) | SQL | Medium | 2026-12-28 |
