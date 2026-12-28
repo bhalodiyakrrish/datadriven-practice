@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-12-28 |
 | [Everything Said Twice](./practice/python/everything-said-twice) | Python | Easy | 2026-12-28 |
 | [Battle of the Aisles](./practice/sql/battle-of-the-aisles) | SQL | Medium | 2026-12-28 |
 | [Caught in the Middle](./practice/sql/caught-in-the-middle) | SQL | Medium | 2026-12-28 |
