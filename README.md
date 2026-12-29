@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Class of February](./practice/sql/class-of-february) | SQL | Easy | 2026-12-29 |
 | [The Scorched Earth Reviews](./practice/sql/the-scorched-earth-reviews) | SQL | Easy | 2026-12-29 |
 | [The Whole Tab](./practice/sql/the-whole-tab) | SQL | Easy | 2026-12-29 |
 | [Proof of Life](./practice/sql/proof-of-life) | SQL | Easy | 2026-12-29 |
