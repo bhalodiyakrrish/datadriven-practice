@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2026-12-29 |
 | [In Sickness and in Health](./practice/sql/in-sickness-and-in-health) | SQL | Hard | 2026-12-29 |
 | [Turned Away](./practice/sql/turned-away) | SQL | Hard | 2026-12-29 |
 | [Repeat Offender](./practice/python/repeat-offender) | Python | Easy | 2026-12-28 |
