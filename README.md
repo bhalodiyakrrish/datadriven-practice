@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-12-29 |
 | [Worse Than Nothing](./practice/sql/worse-than-nothing) | SQL | Easy | 2026-12-29 |
 | [Made You Look](./practice/sql/made-you-look) | SQL | Easy | 2026-12-29 |
 | [The Slow Hours](./practice/sql/the-slow-hours) | SQL | Easy | 2026-12-29 |
