@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-30 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-30 |
 | [Service Roll Call](./practice/sql/service-roll-call) | SQL | Easy | 2026-12-30 |
 | [Worth Keeping](./practice/sql/worth-keeping) | SQL | Easy | 2026-12-29 |
