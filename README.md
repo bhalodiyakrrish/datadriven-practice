@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-30 |
 | [Battle of the Screens](./practice/sql/battle-of-the-screens) | SQL | Easy | 2026-12-30 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-30 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-12-30 |
