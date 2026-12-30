@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-12-30 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-12-30 |
 | [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-12-30 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-12-30 |
