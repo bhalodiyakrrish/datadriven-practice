@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Top Shelf](./practice/sql/the-top-shelf) | SQL | Easy | 2026-12-30 |
 | [Taking the Bait](./practice/sql/taking-the-bait) | SQL | Easy | 2026-12-30 |
 | [A Faltering Pulse](./practice/sql/a-faltering-pulse) | SQL | Easy | 2026-12-30 |
 | [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-30 |
