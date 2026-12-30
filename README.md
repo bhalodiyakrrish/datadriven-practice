@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-30 |
 | [Waiting for Review](./practice/sql/waiting-for-review) | SQL | Easy | 2026-12-30 |
 | [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-30 |
 | [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-12-30 |
