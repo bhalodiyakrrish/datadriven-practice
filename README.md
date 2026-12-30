@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Spring Newcomers](./practice/sql/the-spring-newcomers) | SQL | Easy | 2026-12-30 |
 | [The Eastern Fleet](./practice/sql/the-eastern-fleet) | SQL | Easy | 2026-12-30 |
 | [Room for More](./practice/sql/room-for-more) | SQL | Easy | 2026-12-30 |
 | [Welcome Wagon](./practice/sql/welcome-wagon) | SQL | Easy | 2026-12-30 |
