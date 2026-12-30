@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Late Arrivals](./practice/sql/late-arrivals) | SQL | Easy | 2026-12-30 |
 | [The Middleweights](./practice/sql/the-middleweights) | SQL | Easy | 2026-12-30 |
 | [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-30 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-12-30 |
