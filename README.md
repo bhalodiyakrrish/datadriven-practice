@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Dead Switches](./practice/sql/dead-switches) | SQL | Easy | 2026-12-30 |
 | [Before the East Goes Dark](./practice/sql/before-the-east-goes-dark) | SQL | Easy | 2026-12-30 |
 | [Crying Wolf](./practice/sql/crying-wolf) | SQL | Easy | 2026-12-30 |
 | [No Answer](./practice/sql/no-answer) | SQL | Easy | 2026-12-30 |
