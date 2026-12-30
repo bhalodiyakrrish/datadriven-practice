@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Impressions](./practice/sql/first-impressions) | SQL | Easy | 2026-12-30 |
 | [Morning Noise](./practice/sql/morning-noise) | SQL | Easy | 2026-12-30 |
 | [Before the First Word](./practice/sql/before-the-first-word) | SQL | Easy | 2026-12-30 |
 | [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-30 |
