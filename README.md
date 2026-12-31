@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-31 |
 | [A Phone by Any Name](./practice/sql/a-phone-by-any-name) | SQL | Medium | 2026-12-31 |
 | [Model Students](./practice/sql/model-students) | SQL | Medium | 2026-12-31 |
 | [Background Noise](./practice/sql/background-noise) | SQL | Easy | 2026-12-30 |
