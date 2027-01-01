@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2027-01-01 |
 | [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2027-01-01 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2027-01-01 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2027-01-01 |
