@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Heavy Lifting](./practice/sql/heavy-lifting) | SQL | Medium | 2027-01-01 |
 | [Still Going Live](./practice/sql/still-going-live) | SQL | Medium | 2027-01-01 |
 | [Identical Strangers](./practice/sql/identical-strangers) | SQL | Medium | 2027-01-01 |
 | [The Weight of a Verdict](./practice/sql/the-weight-of-a-verdict) | SQL | Medium | 2027-01-01 |
