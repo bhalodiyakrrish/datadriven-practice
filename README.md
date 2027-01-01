@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Always in June](./practice/sql/always-in-june) | SQL | Medium | 2027-01-01 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-12-31 |
 | [Home Screen Advantage](./practice/sql/home-screen-advantage) | SQL | Medium | 2026-12-31 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-31 |
