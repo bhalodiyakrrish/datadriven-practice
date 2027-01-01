@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Biggest Cloud in the Sky](./practice/sql/biggest-cloud-in-the-sky) | SQL | Medium | 2027-01-01 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2027-01-01 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2027-01-01 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2027-01-01 |
