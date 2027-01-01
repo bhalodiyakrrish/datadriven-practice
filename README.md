@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/krrish_b_de), committed he
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2027-01-01 |
 | [Top Deployed Model](./practice/sql/top-deployed-model) | SQL | Medium | 2027-01-01 |
 | [Good Enough to Ship](./practice/sql/good-enough-to-ship) | SQL | Medium | 2027-01-01 |
 | [Flags of Our Own](./practice/sql/flags-of-our-own) | SQL | Medium | 2027-01-01 |
